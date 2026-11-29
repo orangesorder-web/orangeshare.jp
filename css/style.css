@@ -1463,3 +1463,20 @@ body:not(.page-home) .site-header.is-scrolled .brand-logotype,
 .m-card--dejima .m-img{background:#f0f6f8;}
 .m-card--dejima .m-img img{object-fit:contain;object-position:center;}
 @media(max-width:768px){.case-dejima .case-v2-hero-grid{grid-template-columns:1fr;}.case-dejima .case-dejima-frame{padding:9px;}.case-dejima .case-v2-heading h1{font-size:clamp(1.85rem,5.15vw,2.45rem);}.case-dejima-story-photo{max-width:100%;}}
+
+/* Dejima Wharf case: photographic and illustrated destination storytelling */
+.case-dejima-visual-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px;align-items:start}
+.case-dejima-visual-duo .case-site-photo{margin:0;max-width:none}
+.case-dejima-visual-duo img{width:100%;height:auto;aspect-ratio:16/8;object-fit:cover}
+.case-dejima-charm-header{margin:44px 0 19px;padding-top:27px;border-top:1px solid rgba(60,111,139,.20)}
+.case-dejima-charm-header>span{display:block;font:800 .72rem 'Plus Jakarta Sans',sans-serif;color:#287a9f;letter-spacing:.13em;margin-bottom:10px}
+.case-dejima-charm-header h4{font-size:clamp(1.12rem,2vw,1.5rem);line-height:1.5;margin:0 0 12px;color:#163c53}
+.case-dejima-charm-header p{margin:0 0 20px;color:#526470}
+.case-dejima-charm-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-bottom:17px}
+.case-dejima-charm-gallery figure{margin:0;min-width:0}
+.case-dejima-charm-gallery img{width:100%;aspect-ratio:855/481;object-fit:cover;display:block;border-radius:9px;border:1px solid rgba(54,91,112,.13)}
+.case-dejima-charm-gallery figcaption{font-size:.75rem;line-height:1.65;color:#5b6d75;margin:9px 0 0}
+.case-dejima-charm-link{margin:20px 0 0!important}
+.case-dejima-charm-link a{display:inline-flex;align-items:center;gap:9px;padding:12px 19px;border-radius:100px;border:1px solid rgba(40,122,159,.35);color:#216f92;font-weight:700;text-decoration:none;transition:background .2s,color .2s}
+.case-dejima-charm-link a:hover{background:#216f92;color:#fff}
+@media(max-width:760px){.case-dejima-visual-duo{grid-template-columns:1fr}.case-dejima-charm-gallery{grid-template-columns:1fr;gap:18px}.case-dejima-charm-gallery img{aspect-ratio:855/481}.case-dejima-charm-header{margin-top:32px}}
