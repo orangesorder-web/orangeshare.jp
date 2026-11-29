@@ -1575,3 +1575,38 @@ body:not(.page-home) .site-header.is-scrolled .brand-logotype,
 .infra-disclosure span{color:#397969;font:800 .7rem 'Plus Jakarta Sans',sans-serif;letter-spacing:.12em}
 .infra-disclosure p{font-size:.82rem;line-height:1.9;color:#556b61;margin:10px 0 0}
 @media(max-width:760px){.case-infra .case-v2-hero-grid{grid-template-columns:1fr}.case-infra-frame{transform:none;padding:10px}.infra-art{min-height:220px}.infra-marquee-visual .infra-art{min-height:0}.infra-disclosure{padding:20px}}
+
+/* Yamaue: original food-photo editorial site presentation; image sources are the client's official site */
+.case-yamaue-hero{background:linear-gradient(130deg,#faf5eb,#fffaf2 56%,#f1e5d2)}
+.case-yamaue .case-v2-heading h1{font-size:clamp(1.88rem,2.55vw,3.05rem);line-height:1.53}
+.case-yamaue .case-v2-client-heading{border-left-color:#a07a49}
+.case-yamaue .case-v2-summary{background:#f7f3eb}
+.case-yamaue .case-v2-summary-card{border-color:#e8ddcf}
+.case-yamaue .case-v2-summary-card>span,.case-yamaue .case-v2-story-label p,.case-yamaue .case-v2-highlight span{color:#9b7146}
+.case-yamaue .case-v2-highlight{background:#faf4ea}
+.case-yamaue-frame{background:#fff;border-radius:13px;padding:16px;box-shadow:0 23px 50px rgba(80,56,28,.16);transform:rotate(2deg)}
+.case-yamaue-visual-note{text-align:center;color:#857b6d;font-size:.73rem;line-height:1.6;margin:18px 0 0}
+.yamaue-showcase{position:relative;background:#fff;aspect-ratio:1.51;border:1px solid #ece4d9;border-radius:7px;overflow:hidden;display:flex;flex-direction:column}
+.yamaue-showcase-bar{height:20%;display:flex;align-items:center;justify-content:space-between;padding:6px 7%;gap:12px;background:#fff}
+.yamaue-showcase-name{font-family:'Noto Sans JP',sans-serif;white-space:nowrap;letter-spacing:.07em;color:#4c4035;font-size:clamp(.75rem,1.24vw,1.05rem)}
+.yamaue-showcase-name strong{font-size:1.3em;font-weight:700}
+.yamaue-showcase-nav{font-size:clamp(.45rem,.68vw,.65rem);letter-spacing:.06em;color:#84786a;white-space:nowrap}
+.yamaue-showcase-photos{display:grid;grid-template-columns:1fr 1fr;flex:1;min-height:0;overflow:hidden}
+.yamaue-showcase-photos img{display:block;width:100%;height:100%;min-height:0;object-fit:cover}
+.yamaue-showcase-caption{position:absolute;left:7%;bottom:8%;z-index:1;padding:13px 18px;background:rgba(255,253,249,.94);border-left:3px solid #a58256;box-shadow:0 8px 22px rgba(0,0,0,.1)}
+.yamaue-showcase-caption span{display:block;font-size:clamp(.55rem,.8vw,.78rem);margin-bottom:5px;letter-spacing:.08em;color:#7c634c}
+.yamaue-showcase-caption strong{font-size:clamp(.87rem,1.45vw,1.28rem);line-height:1.4;color:#3f322b}
+.case-spotlight-yamaue .case-spotlight-img{background:#f7f1e7;padding:10px;aspect-ratio:1.5}
+.case-spotlight-yamaue .case-spotlight-overline,.case-spotlight-yamaue .case-spotlight-read{color:#9b7146}
+.yamaue-spotlight-visual .yamaue-showcase{width:100%;height:100%;aspect-ratio:auto}
+.yamaue-spotlight-visual .yamaue-showcase-caption{padding:9px 12px}
+.yamaue-marquee-visual{padding:0!important;background:#f7f0e4!important}
+.yamaue-marquee-visual .yamaue-showcase{height:100%;width:100%;aspect-ratio:auto;border:0;border-radius:0}
+.yamaue-marquee-visual .yamaue-showcase-bar{height:22%}
+.yamaue-marquee-visual .yamaue-showcase-nav{display:none}
+.yamaue-marquee-visual .yamaue-showcase-caption{padding:7px 10px;bottom:6%}
+.yamaue-marquee-visual .yamaue-showcase-caption span{font-size:.47rem}
+.yamaue-marquee-visual .yamaue-showcase-caption strong{font-size:.73rem}
+.case-yamaue-photo{max-width:660px}
+.case-yamaue-photo img{width:100%;height:auto;object-fit:contain}
+@media(max-width:760px){.case-yamaue .case-v2-hero-grid{grid-template-columns:1fr}.case-yamaue-frame{transform:none;padding:10px}.yamaue-showcase-nav{display:none}.case-yamaue .case-v2-heading h1{font-size:clamp(1.85rem,5vw,2.5rem)}}
