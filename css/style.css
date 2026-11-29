@@ -1518,3 +1518,26 @@ body:not(.page-home) .site-header.is-scrolled .brand-logotype,
 .academic-marquee-visual .academic-abstract-ja{font-size:.65rem}
 .academic-marquee-visual .academic-abstract-note{font-size:.4rem;margin-top:10px}
 @media(max-width:760px){.case-academic .case-v2-hero-grid{grid-template-columns:1fr}.case-academic-visual-frame{transform:none}.academic-abstract{min-height:220px}.academic-spotlight-visual{min-height:240px}.case-academic-disclosure{padding:20px}.academic-marquee-visual .academic-abstract{min-height:0}}
+
+
+/* IST ICT project screenshot and service-focused case */
+.case-ist-hero{background:linear-gradient(124deg,#edf5fd 0%,#f7fafc 50%,#e5f0fa 100%)}
+.case-ist .case-v2-heading h1{font-size:clamp(1.85rem,2.6vw,3rem);line-height:1.55}
+.case-ist .case-v2-visual{transform:rotate(2.3deg)}
+.case-ist .case-v2-visual:hover{transform:rotate(2.3deg)}
+.case-ist-frame{padding:15px;border-radius:13px;background:#fff;box-shadow:0 19px 48px rgba(23,62,110,.18);overflow:hidden}
+.case-ist-frame img{display:block;width:100%;height:auto;aspect-ratio:2048/1022;object-fit:contain;border:1px solid #d6e2ef;border-radius:5px}
+.case-ist .case-v2-client-heading{border-left-color:#2566aa}
+.case-ist .case-v2-summary{background:#f1f6fc}
+.case-ist .case-v2-summary-card{border-color:#dae6f2}
+.case-ist .case-v2-summary-card>span,.case-ist .case-v2-story-label p{color:#286bb0}
+.case-ist .case-v2-highlight{background:#edf5fc}
+.case-ist .case-v2-highlight span{color:#286bb0}
+.case-ist-photo{max-width:690px}
+.case-ist-photo img{aspect-ratio:2048/1022}
+.case-spotlight-ist .case-spotlight-img{background:#e8f2fb;padding:10px;aspect-ratio:2048/1022}
+.case-spotlight-ist .case-spotlight-img img{width:100%;height:100%;object-fit:contain}
+.case-spotlight-ist .case-spotlight-overline,.case-spotlight-ist .case-spotlight-read{color:#2666a4}
+.m-card--ist .m-img{background:#e5f0fa}
+.m-card--ist img{width:100%;height:100%;object-fit:contain}
+@media(max-width:760px){.case-ist .case-v2-hero-grid{grid-template-columns:1fr}.case-ist .case-v2-visual,.case-ist .case-v2-visual:hover{transform:none}.case-ist-frame{padding:9px}}
